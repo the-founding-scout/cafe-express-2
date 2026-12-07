@@ -8,10 +8,10 @@
     <string name="rb_grand">Grand</string>
     <string name="creme">Crème (+2 DH)</string>
     <string name="recap_total">Total : %1$d DH</string>
-    <string name="titre_menu">Notre Menu</string>
-    <string name="titre_patisserie">Notre Patisserie</string>
-    <string name="voir_notre_menu">Voir notre menu</string>
-    <string name="voir_notre_patisserie">Voir notre patisserie</string>
+    <string name="titre_menu">Notre menu de boissons</string>
+    <string name="titre_patisserie">Notre menu de patisserie</string>
+    <string name="voir_notre_menu">Voir notre menu de boissons</string>
+    <string name="voir_notre_patisserie">Voir notre menu de patisserie</string>
     <string name="titre_recapitulatif">Récapitulatif</string>
     <string name="btn_terminer">Términer</string>
 </resources>
